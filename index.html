@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>记忆训练游戏</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>记忆训练</h1>
+    <div class="controls">
+      <div class="stats">
+        <span>移动: <span id="moves">0</span></span>
+        <span>时间: <span id="timer">0s</span></span>
+        <span>最佳: <span id="best">—</span></span>
+      </div>
+      <div class="actions">
+        <select id="difficulty">
+          <option value="6">简单（6对）</option>
+          <option value="8" selected>中等（8对）</option>
+          <option value="10">困难（10对）</option>
+        </select>
+        <button id="restart">重新开始</button>
+      </div>
+    </div>
+
+    <section id="board" class="board"></section>
+
+    <footer class="hint">点击卡片配对相同图标。完成后会保存最佳成绩到本地。</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
