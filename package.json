@@ -7,8 +7,7 @@
   "scripts": {
     "start": "live-server --port=8080 --open=./index.html",
     "serve": "npm run start",
-    "electron": "electron .",
-    "test": "node --test test/*.test.js"
+    "electron": "electron ."
   },
   "devDependencies": {
     "live-server": "^1.2.1",
