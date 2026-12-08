@@ -8,9 +8,9 @@
         "ios": "expo start --ios"
     },
     "dependencies": {
-        "electron": "^40.6.1",
-        "expo": "~49.0.0",
+        "electron": "^42.11.16",
+        "expo": "~58.1.1",
         "react": "18.2.0",
-        "react-native": "^0.72.10"
+        "react-native": "^0.88.2"
     }
 }
